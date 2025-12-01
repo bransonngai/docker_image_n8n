@@ -1,0 +1,9 @@
+# Environment file with sensitive data
+.env
+
+# Docker volumes
+volumes/
+
+# OS files
+.DS_Store
+Thumbs.db
